@@ -1,0 +1,216 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #f5f5f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.header-dark {
+  background-color: #2c2c2c;
+  color: #fff;
+  padding: 10px 0;
+}
+
+.header-dark .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  text-align: right;
+  font-size: 14px;
+}
+
+.main-header {
+  background-color: #3a3a3a;
+  color: #fff;
+  padding: 15px 0;
+  border-bottom: 3px solid #007bff;
+}
+
+.main-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.main-header h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+}
+
+.panel-body {
+  padding: 15px;
+}
+
+.panel-footer {
+  padding: 10px 15px;
+  background-color: #f5f5f5;
+  border-top: 1px solid #ddd;
+  border-bottom-right-radius: 3px;
+  border-bottom-left-radius: 3px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.btn-success {
+  background-color: #8bc34a;
+  color: white;
+}
+
+.btn-success:hover {
+  background-color: #7cb342;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 7px;
+  font-size: 11px;
+  font-weight: bold;
+  line-height: 1;
+  color: #fff;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: baseline;
+  border-radius: 10px;
+}
+
+.badge-info {
+  background-color: #5bc0de;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.img-circle {
+  border-radius: 50%;
+}
+
+.img-bordered-primary {
+  border: 3px solid #007bff;
+}
+
+.semibold {
+  font-weight: 600;
+}
+
+.mt0 {
+  margin-top: 0;
+}
+
+.mb5 {
+  margin-bottom: 5px;
+}
+
+.pt10 {
+  padding-top: 10px;
+}
+
+.pt0 {
+  padding-top: 0;
+}
+
+.pb0 {
+  padding-bottom: 0;
+}
+
+.bgcolor-default {
+  background-color: #e0e7ff;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+table td {
+  padding: 8px;
+}
+
+.MsoNormal {
+  margin: 0;
+}
+
+.text-primary {
+  color: #007bff;
+}
+
+.text-default {
+  color: #333;
+}
+
+.admin-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.login-container {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.seafarer-card {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.photo-upload {
+  margin: 15px 0;
+}
+
+.photo-preview {
+  max-width: 200px;
+  margin-top: 10px;
+  border-radius: 8px;
+}
